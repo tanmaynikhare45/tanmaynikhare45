@@ -18,7 +18,7 @@
 - 🎓 Third-year CSE (AI & ML) student at VIT Pune.
 - 🤖 Interested in Machine Learning, AI and intelligent systems.
 - ⚙️ Learning Python backend development and FastAPI.
-- 💻 320+ DSA problems solved | Codeforces 1100+.
+- 💻 320+ DSA problems solved | Codeforces 1200+.
 - 🚀 Building projects that combine AI with real-world applications.
 
 ### ⚡ Tech Stack
@@ -45,26 +45,7 @@
 
 ---
 
-### 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🚇 **MetroGuard** | Real-time metro compressor predictive maintenance using ML, Kafka and FastAPI. |
-| 🏙️ **Civic Eye** | AI-powered civic issue detection using computer vision and automated grievance classification. |
-
-[Explore my repositories →](https://github.com/tanmaynikhare45?tab=repositories)
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=tanmaynikhare45&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmaynikhare45&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
