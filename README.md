@@ -18,7 +18,7 @@
 - 🎓 Third-year CSE (AI & ML) student at VIT Pune.
 - 🤖 Interested in Machine Learning, AI and intelligent systems.
 - ⚙️ Learning Python backend development and FastAPI.
-- 💻 320+ DSA problems solved | Codeforces 1200+.
+- 💻 400+ DSA problems solved | Codeforces 1200+.
 - 🚀 Building projects that combine AI with real-world applications.
 
 ### ⚡ Tech Stack
